@@ -25,3 +25,149 @@
   bottom: 90px;
   left: 25px;
 }
+
+/* TECHNICAL SKILLS - IMPROVED DESIGN */
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.skill-card {
+  padding: 28px;
+  border: 1px solid #263d60;
+  border-radius: 16px;
+  background: linear-gradient(
+    145deg,
+    #142440,
+    #101b2d
+  );
+  transition: all 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+  border-color: #7da9ff;
+  box-shadow: 0 12px 35px rgba(75, 130, 230, 0.13);
+}
+
+/* ICON AND HEADING SIDE BY SIDE */
+
+.skill-heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding-bottom: 17px;
+  border-bottom: 1px solid #30415d;
+  margin-bottom: 22px;
+}
+
+.skill-icon {
+  min-width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  padding: 0 8px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #328cff, #5946e8);
+  color: white;
+  font-weight: 800;
+  font-size: 17px;
+  margin: 0;
+}
+
+.skill-heading h3 {
+  font: 700 1.12rem Manrope, sans-serif;
+  color: #f5f7fb;
+  margin: 0;
+}
+
+/* VERTICAL SKILL LIST */
+
+.skill-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skill-list li {
+  position: relative;
+  padding-left: 27px;
+  margin-bottom: 11px;
+  color: #c5d1e3;
+  font-size: 0.91rem;
+  line-height: 1.6;
+}
+
+.skill-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #568fff;
+  box-shadow: 0 0 10px rgba(86, 143, 255, 0.5);
+}
+
+.skill-list li:last-child {
+  margin-bottom: 0;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 650px) {
+  .skill-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-card {
+    padding: 23px;
+  }
+
+  .skill-heading {
+    gap: 14px;
+  }
+
+  .skill-heading h3 {
+    font-size: 1rem;
+  }
+}
+
+/* Certificates - Hide Preview Images */
+
+.certificate-card {
+  grid-template-columns: 1fr;
+}
+
+.certificate-info {
+  padding: 28px;
+}
+
+.certificate-info .text-link {
+    display: inline-block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    font-size: 22px !important;
+    font-weight: 900 !important;
+    color: #315b9b !important;
+    margin-top: 18px;
+    text-decoration: none;
+}
+
+.certificate-info .text-link:hover {
+    color: #527fd0 !important;
+}
+.hero-photo {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #7da9ff;
+    position: relative;
+    z-index: 2;
+    display: block;
+    margin: 0 auto;
+}
